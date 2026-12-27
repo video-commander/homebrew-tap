@@ -1,15 +1,15 @@
 class FfmpegVc < Formula
   desc "Portable static FFmpeg with x264, x265, SVT-AV1, dav1d, zimg and libass"
   homepage "https://github.com/video-commander/ffmpeg-builder"
-  version "9.0.1-4"
+  version "9.0.3"
   license "GPL-3.0-or-later"
 
   if Hardware::CPU.arm?
-    url "https://github.com/video-commander/ffmpeg-builder/releases/download/v9.0.1-4/ffmpeg-9.0.1-macos-arm64.zip"
-    sha256 "d0384565fc656057fb547704dcf091d3013fb18a27981fd0d1c98b053208d6a2"
+    url "https://github.com/video-commander/ffmpeg-builder/releases/download/v9.0.3/ffmpeg-9.0.3-macos-arm64.zip"
+    sha256 "f62f635ebb4a31f46fbabad5949be917e1947be087ca3505a895564fb1f84b2c"
   else
-    url "https://github.com/video-commander/ffmpeg-builder/releases/download/v9.0.1-4/ffmpeg-9.0.1-macos-x86_64.zip"
-    sha256 "9a59aab845661a2f3293ddff462590fe8555b8eb08ceb312e526d0faf5c1880e"
+    url "https://github.com/video-commander/ffmpeg-builder/releases/download/v9.0.3/ffmpeg-9.0.3-macos-x86_64.zip"
+    sha256 "79c4180665ee2776e571fcc46d256f0edecd5a87db7235fe34162619c88a34fe"
   end
 
   livecheck do

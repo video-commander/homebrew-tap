@@ -32,7 +32,10 @@ jobs:
           rm -rf "$dir"
           ln -s "$GITHUB_WORKSPACE" "$dir"
 
+      # Style does not depend on the architecture, and it needs shellcheck, which
+      # has no Intel bottle and builds GHC from source there.
       - run: brew style video-commander/tap
+        if: matrix.os == 'macos-26'
       - run: brew audit --strict --online video-commander/tap/ffmpeg-vc
 
       # The formula deliberately conflicts with core ffmpeg.

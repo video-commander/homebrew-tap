@@ -28,8 +28,8 @@ class FfmpegVc < Formula
   end
 
   test do
-    assert_match "ffmpeg version #{version.to_s.sub(/-\d+$/, "")}",
-                 shell_output("#{bin}/ffmpeg -version")
+    ffmpeg_version = version.to_s.sub(/-\d+$/, "")
+    assert_match "ffmpeg version #{ffmpeg_version}", shell_output("#{bin}/ffmpeg -version")
     assert_match "--enable-libdav1d", shell_output("#{bin}/ffmpeg -hide_banner -buildconf 2>&1")
     assert_match "--enable-libzimg", shell_output("#{bin}/ffprobe -hide_banner -buildconf 2>&1")
   end

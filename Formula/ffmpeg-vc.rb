@@ -1,7 +1,6 @@
 class FfmpegVc < Formula
   desc "Portable static FFmpeg with x264, x265, SVT-AV1, dav1d, zimg and libass"
   homepage "https://github.com/video-commander/ffmpeg-builder"
-  version "9.0.3"
   license "GPL-3.0-or-later"
 
   if Hardware::CPU.arm?
